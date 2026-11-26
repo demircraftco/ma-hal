@@ -1,17 +1,14 @@
 # Ma Hâl
 
-Kendine sorduğun soruları getirdiğin dokuz kişilik bir masa: bir mentorluk ve danışman kurulu. Masa sana akıl vermez, ayna tutar. Dinler, duyduğunu geri söyler, bir sonraki soruyu sorar. Senin kendi fikirlerinle sana yardım eder; kararı sen verirsin.
+<p align="center"><img src="media/masa.svg" width="520" alt="Dokuz sandalyeli yuvarlak bir masa; bir sandalye senin için boş"></p>
 
-## İsim
-- **Ma** (間): Japoncada iki şeyin arasındaki boşluk, nefes alınan an.
-- **Hâl**: o anki durum; iyi ya da kötü diye sınıflanmayan, olduğu gibi kabul edilen hâl.
-- **Mahal**: iki kelime yan yana gelince Türkçede "yer, mekân".
-- **My hâl**: İngilizce okununca "benim hâlim".
+**Gel, otur, sohbet edelim. ☕**
 
-Kısaca: her hâline yer olan bir boşluk.
+Dokuz kişilik bir masa: bir mentorluk ve danışman kurulu. Akıl vermez, ayna tutar. Sorunu getirirsin; masa dinler, duyduğunu geri söyler, sana tek bir soru sorar. Kararı sen verirsin.
 
-## Başlamak
-Gereken: [Claude Code](https://docs.claude.com/en/docs/claude-code/overview) ve kendi Claude hesabın.
+## Başla
+
+**Claude Code varsa** (üç satır):
 
 ```
 git clone https://github.com/demircraftco/ma-hal.git
@@ -19,49 +16,36 @@ cd ma-hal
 claude
 ```
 
-Açılınca **"başla"** yaz. Masa kendini tanıtır, nasıl kullanıldığını anlatır, seni birkaç soruyla tek tek tanır ve `BENIM.md` dosyanı seninle birlikte doldurur. Sonra ilk sorunu sorar.
+**Kurulum istemiyorsan:** [claude.ai](https://claude.ai)'de yeni bir proje aç; bu depodaki `CLAUDE.md`, `MASA.md` ve `.claude/skills/basla/SKILL.md` dosyalarını projeye ekle.
 
-## Masadakiler
-| Alan | Üye |
-|---|---|
-| Merak | Richard Feynman |
-| İç dünya | Carl Gustav Jung · David D. Burns |
-| Beden | Henry David Thoreau |
-| Birliktelik | Ray Oldenburg |
-| Akış | Mihaly Csikszentmihalyi |
-| Düzen | Taiichi Ohno |
-| Yeter | Morgan Housel |
-| Bütün hayat | Hakuhodo |
+İki yolda da ilk söyleyeceğin tek kelime: **başla**. Masa kendini tanıtır, seni birkaç soruyla tanır, sonra ilk sorunu sorar.
 
-Her seferinde konuya en çok değen birkaç üye konuşur, her biri en çok iki cümleyle. Biri **öbür pencere** olur: illa karşı çıkmaz, bakışı başka bir yere çeker. Ayrıntılar: `MASA.md`.
+## Masada kim var
 
-## Bir oturum nasıl akar
-1. Soruyu tek cümleyle getirirsin.
-2. Masa konuşur, sonra sana **tek bir soru** sorar.
-3. Cevabını "Duyduğum şu: …" diye geri verir, bir sonraki soruya geçer.
-4. Kapanışta: ortak nokta, tek bir adım ve bırakılacak bir şey.
+Feynman merakını kurcalar. Jung içine bakar, Burns cümlene bir ad koyar. Thoreau seni yürüyüşe çıkarır. Oldenburg kiminle konuşabileceğini sorar. Csikszentmihalyi akışta mısın diye bakar, Ohno işin nerede beklediğini. Housel "senin için yeter ne kadar?" der. Hakuhodo hepsinin üstünden bütün gününe bakar.
 
-| Söylersen | Masa ne yapar |
-|---|---|
-| Bir soru | Üyeler konuşur, sana tek soru döner |
-| "1 gün" · "1 hafta" · "1 ay" | O ufka göre: özler ve bırakılanlar |
-| "misafir çağır: …" | Konu için bir uzman masaya gelir, sonra gider |
-| "toparlayalım" | Kararların kısa özeti `oturumlar/`'a yazılır |
-| "kayıtsız" | O oturum hiçbir yere yazılmaz |
-| "geri bakalım" | Ayda bir: bu masa bana iyi geldi mi? |
+Her seferinde birkaç kişi konuşur, her biri en çok iki cümleyle. Biri **öbür pencere** olur: illa karşı çıkmaz, bakışı başka bir yere çeker. Bir sandalye de hep boş: o senin.
 
-## Gizlilik
-- `BENIM.md` ve `oturumlar/` klasörü **yalnız senin bilgisayarında** kalır; depoya girmez (`.gitignore`).
-- Depoda yalnız masanın kendisi var: üyeler, kurallar, isim.
-- Masaya yeni bir üye ya da kural önermek istersen PR açabilirsin; konuştukların asla depoya girmez.
+## Neden
 
-## Masa terapi değildir
-Ağır bir şey çıkarsa masa bunu açıkça söyler ve bir insana, bir uzmana gitmeni önerir.
+> "Bu masa bana huzuru, yavaşlığı, hayatı hissettiriyor; akışı hissettiriyor. Ben de insanlara bunu sunmak istiyorum, ama insanlardan önce kendime sunuyorum."
 
-## Masadaki isimler
-Üyelerin söyledikleri, o kişilerin ve kurumların bilinen ilkelerinden yola çıkan yorumlardır; onların sözü değildir. Bu kişi ve kurumlarla hiçbir bağlantımız yoktur.
+> "Hep iyi hâlimizi arıyoruz, hep güzel olanı optimize ediyoruz. İyi hâlim, güzel hâlim yerine herhangi bir hâlimde olmaz mıyım? Ben öyle bir hâl istiyorum ki iyi ya da kötü diye sınıflandırılmamış; her şeyiyle kabul bir hâl."
 
-## Lisans
-[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/): kullanabilir, değiştirebilir ve paylaşabilirsin; kaynak göster ve değiştirdiğini aynı lisansla paylaş. Tam metin: `LICENSE`.
+> "Bu, para kazandırmadan insanlara yardım edecek bir bakış açısı olarak çıkmalı."
 
-Ma Hâl, DemirCraft Co · 2026
+> "Fikir mikrop kapabilir, yayılsın."
+
+— Oğuz, masayı ilk kuran
+
+**İsim:** Ma (間, aradaki boşluk) + Hâl (olduğu gibi kabul edilen durum) = Mahal (yer). İngilizce okununca da "my hâl", benim hâlim. Her hâline yer olan bir boşluk.
+
+## Bilmen gereken üç şey
+
+- **Konuştukların sende kalır.** `BENIM.md` ve `oturumlar/` yalnız senin bilgisayarında durur, depoya girmez.
+- **Masa terapi değildir.** Ağır bir şey çıkarsa bunu açıkça söyler ve bir insana yönlendirir.
+- **Üyelerin sözleri yorumdur.** O kişilerin ve kurumların bilinen ilkelerinden yola çıkar; onlarla bir bağlantımız yok.
+
+Masaya yeni bir üye ya da kural önermek istersen PR aç. Ayrıntılar: `MASA.md` · `CLAUDE.md`.
+
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/): kullan, değiştir, paylaş; kaynak göster, aynı lisansla paylaş. · DemirCraft Co · 2026
