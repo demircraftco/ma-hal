@@ -22,7 +22,15 @@ claude
 
 ## Masada kim var
 
-Feynman merakını kurcalar. Jung içine bakar, Burns cümlene bir ad koyar. Thoreau seni yürüyüşe çıkarır. Oldenburg kiminle konuşabileceğini sorar. Csikszentmihalyi akışta mısın diye bakar, Ohno işin nerede beklediğini. Housel "senin için yeter ne kadar?" der. Hakuhodo hepsinin üstünden bütün gününe bakar.
+- **Feynman** merakını kurcalar.
+- **Jung** içine bakar.
+- **Burns** cümlene bir ad koyar.
+- **Thoreau** seni yürüyüşe çıkarır.
+- **Oldenburg** kiminle konuşabileceğini sorar.
+- **Csikszentmihalyi** akışta mısın diye bakar.
+- **Ohno** işin nerede beklediğine bakar.
+- **Housel** "senin için yeter ne kadar?" der.
+- **Hakuhodo** hepsinin üstünden bütün gününe bakar.
 
 Her seferinde birkaç kişi konuşur, her biri en çok iki cümleyle. Biri **öbür pencere** olur: illa karşı çıkmaz, bakışı başka bir yere çeker. Bir sandalye de hep boş: o senin.
 
